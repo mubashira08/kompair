@@ -1,4 +1,3 @@
-import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { InstallBanner } from './components/InstallBanner';
 import { Login } from './pages/Login';

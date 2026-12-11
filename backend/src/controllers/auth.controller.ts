@@ -110,7 +110,7 @@ export const verifyOtp = async (req: Request, res: Response, next: NextFunction)
       [userId, refreshTokenHash, refreshExpiresAt]
     );
 
-    res.json({ accessToken, refreshToken, isNewUser });
+    res.json({ accessToken, refreshToken, isNewUser, userId });
   } catch (error) {
     next(error);
   }
